@@ -1,0 +1,24 @@
+﻿# R x86_64-w64-mingw32.x86_64-w64-mingw32
+ # R x86_64.x86_64
+ # R mingw32.mingw32
+ # R ucrt.ucrt
+ # R x86_64, mingw32.x86_64, mingw32
+ # R .
+ # R 4.4
+ # R 6.1.6.1
+ # R 2026.2026
+ # R 06.06
+ # R 24.24
+ # R 90187.90187
+ # R R.R
+ # R R version 4.6.1 (2026-06-24 ucrt).R version 4.6.1 (2026-06-24 ucrt)
+ # R Happy Hop.Happy Hop
+scPagwas==2.0.0
+Seurat==6.0.1
+SeuratObject==5.4.0
+data.table==1.18.6.1
+Matrix==1.7.5
+glmnet==5.2
+GenomicRanges==1.66.0
+bigstatsr==1.6.2
+irlba==2.4.1

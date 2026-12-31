@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or analytical pipeline, please cite the associated manuscript."
+title: "IgAVN-scPagwas-scDRS: Single-Cell Polygenic Decoding, Cross-Cohort Validation, and TCM Structural Pharmacology of Adult IgA Vasculitis Nephritis"
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+authors:
+  - family-names: "Zheng"
+    given-names: "Guimin"
+keywords:
+  - IgA vasculitis nephritis
+  - IgA vasculitis
+  - IgA nephropathy
+  - scPagwas
+  - scDRS
+  - AutoDock Vina
+  - single-cell RNA sequencing

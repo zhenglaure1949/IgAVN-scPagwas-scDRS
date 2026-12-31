@@ -1,0 +1,15 @@
+# Large raw downloads, intermediate objects, local environments & binaries
+data/raw/
+data/processed/
+.venv/
+r_lib/
+tools/
+*.h5ad
+*.rds
+*.gz
+*.mtx
+*.pdbqt
+__pycache__/
+*.pyc
+.Rhistory
+.RData
