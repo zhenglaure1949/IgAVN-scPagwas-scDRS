@@ -1,0 +1,11 @@
+p <- file.path(getwd(), "IgAVN", "Title1_scPagwas_scDRS", "r_lib")
+.libPaths(c(p, .Library))
+suppressPackageStartupMessages({
+  library(bigstatsr)
+  library(scPagwas)
+})
+print(bigstatsr:::FBM_RC$def@refMethods$initialize)
+cat("--- assert_dir ---\n")
+print(bigassertr::assert_dir)
+cat("--- Pathway_block_func ---\n")
+print(scPagwas::Pathway_block_func)
